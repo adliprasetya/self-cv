@@ -1,0 +1,94 @@
+.experience {
+  border-bottom: 5px solid #1a1a1a;
+  position: relative;
+  overflow: hidden;
+}
+
+.dotsBar {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.pulseDot {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 3px solid #1a1a1a;
+  background: var(--accent-yellow);
+  box-shadow: 3px 3px 0 #1a1a1a;
+  will-change: transform, border-color;
+  transition: border-color 0.1s;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.timelineItem {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  transition: all 0.1s ease;
+}
+
+.timelineItem:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 #1a1a1a;
+}
+
+.timelineHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.timelineRole {
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+.timelineCompany {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+}
+
+.timelinePeriod {
+  background: var(--accent-yellow);
+  padding: 0.3rem 0.75rem;
+  border: 2px solid #1a1a1a;
+  font-weight: 600;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.timelineItems {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.timelineItems li {
+  padding-left: 1.25rem;
+  position: relative;
+  font-size: 0.95rem;
+}
+
+.timelineItems li::before {
+  content: ">";
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+  color: var(--accent-red);
+}

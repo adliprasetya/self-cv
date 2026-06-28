@@ -1,0 +1,90 @@
+.about {
+  border-bottom: 5px solid #1a1a1a;
+  position: relative;
+  overflow: hidden;
+}
+
+.repelBlock {
+  position: absolute;
+  border: 3px solid #1a1a1a;
+  background: var(--accent-yellow);
+  pointer-events: none;
+  will-change: transform, opacity;
+  transition: background 0.3s;
+}
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.aboutCard {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.aboutInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.infoItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--white);
+  border: var(--border);
+  padding: 0.75rem 1rem;
+  font-weight: 500;
+  transition: all 0.1s ease;
+}
+
+.infoItem:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow);
+}
+
+.infoLabel {
+  font-weight: 700;
+  background: var(--accent-yellow);
+  padding: 0.15rem 0.5rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.socialLink {
+  padding: 0.5rem 1rem;
+  background: var(--white);
+  border: var(--border);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  transition: all 0.1s ease;
+}
+
+.socialLink:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--shadow);
+  background: var(--accent-yellow);
+}
+
+@media (max-width: 768px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+  }
+}

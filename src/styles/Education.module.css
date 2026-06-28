@@ -1,0 +1,77 @@
+.education {
+  border-bottom: 5px solid #1a1a1a;
+  position: relative;
+  overflow: hidden;
+}
+
+.diagonalStrip {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 20px,
+    rgba(26, 26, 26, 0.04) 20px,
+    rgba(26, 26, 26, 0.04) 22px
+  );
+  background-size: 200% 200%;
+  transition: opacity 0.1s;
+}
+
+.eduGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+.eduCard {
+  background: var(--white);
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: all 0.1s ease;
+}
+
+.eduCard:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 8px 8px 0 #1a1a1a;
+}
+
+.eduDegree {
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: -0.3px;
+}
+
+.eduSchool {
+  font-weight: 600;
+  color: var(--accent-blue);
+}
+
+.eduMeta {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 0.25rem;
+}
+
+.eduBadge {
+  background: var(--accent-yellow);
+  border: 2px solid #1a1a1a;
+  padding: 0.2rem 0.6rem;
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 768px) {
+  .eduGrid {
+    grid-template-columns: 1fr;
+  }
+}
